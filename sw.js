@@ -1,7 +1,8 @@
 // 通貨コンバーター: 画面ファイルを端末にキャッシュし、オフラインでも起動できるようにする
-const C = "fx3-v2";
+const C = "fx3-v3";
 self.addEventListener("install", e => {
-  e.waitUntil(caches.open(C).then(c => c.addAll(["./", "./index.html"])));
+  e.waitUntil(caches.open(C).then(c => c.addAll(["./", "./index.html",
+    "./fonts/lexend.woff2", "./fonts/notosansjp.woff2"])));
   self.skipWaiting();
 });
 self.addEventListener("activate", e => {
